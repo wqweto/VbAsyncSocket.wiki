@@ -1,4 +1,6 @@
-## Schannel client-side support in legacy OSes
+Cipher suites are listed in order of preference.
+
+Most connections to hosts which still support TLS 1.0 are able to negotiate `TLS_RSA_WITH_3DES_EDE_CBC_SHA` only.
 
 #### NT 4.0 default Schannel TLS1_0_CLIENT Cipher Suites
 
@@ -60,5 +62,3 @@ TLS_DHE_DSS_WITH_AES_256_CBC_SHA256 (0x6a)      | WEAK        | 256
 TLS_DHE_DSS_WITH_AES_128_CBC_SHA256 (0x40)      | WEAK        | 128
 TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA (0x13)        | WEAK        | 112
 
-#### Notes
-Most connections to sites that still support TLS 1.0 negotiate TLS_RSA_WITH_3DES_EDE_CBC_SHA
