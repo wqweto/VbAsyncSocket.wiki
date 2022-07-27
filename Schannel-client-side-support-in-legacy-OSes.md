@@ -29,7 +29,7 @@ TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA       | 0x13
 TLS_DHE_DSS_WITH_DES_CBC_SHA            | 0x12
 TLS_DHE_DSS_EXPORT1024_WITH_DES_CBC_SHA | 0x63          
 
-### Windows XP default Schannel TLS1_0_CLIENT Cipher Suites
+#### Windows XP default Schannel TLS1_0_CLIENT Cipher Suites
 
 Name                                            | Verdict     | Strength
 ----                                            | -------     | --------
@@ -45,7 +45,7 @@ TLS_DHE_DSS_WITH_3DES_EDE_CBC_SHA (0x13)        | WEAK        | 112
 TLS_DHE_DSS_WITH_DES_CBC_SHA (0x12)             | INSECURE    | 56
 TLS_DHE_DSS_EXPORT1024_WITH_DES_CBC_SHA (0x63)  | INSECURE    | 56
 
-#### Windows POS Ready default Schannel TLS1_2_CLIENT Cipher Suites
+#### Windows XP POS Ready default Schannel TLS1_2_CLIENT Cipher Suites
 
 Name                                            | Verdict     | Strength
 ----                                            | -------     | --------
